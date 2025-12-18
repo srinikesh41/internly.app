@@ -1,0 +1,35 @@
+# Backend folder (not needed - using Next.js API routes)
+backend/
+
+# Python
+*.pyc
+__pycache__/
+venv/
+.env
+.env.local
+.env*.local
+
+# Node
+node_modules/
+.next/
+out/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documentation (local reference)
+CODEBASE_STATUS.md
+
+# Build artifacts
+.turbo
+*.tsbuildinfo
+.vercel
+
+# Testing
+coverage/
+.nyc_output/
